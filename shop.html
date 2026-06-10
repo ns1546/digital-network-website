@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের শপ | Digital Network</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header { background: linear-gradient(135deg, var(--bg-dark), var(--primary-dark)); padding: 100px 0 60px; color: white; text-align: center; }
+        .page-header h1 { color: white; font-size: 3rem; margin-bottom: 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+        .product-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color); transition: var(--transition); display: flex; flex-direction: column; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-xl); }
+        .product-img { width: 100%; height: 220px; object-fit: contain; background-color: #f1f5f9; padding: 20px; }
+        .product-info { padding: 25px; flex: 1; display: flex; flex-direction: column; }
+        .product-title { font-size: 1.25rem; margin-bottom: 10px; color: var(--text-dark); }
+        .product-desc { color: var(--text-light); font-size: 0.95rem; margin-bottom: 20px; flex: 1; }
+        .product-price { font-size: 1.5rem; font-weight: 700; color: var(--primary); font-family: var(--font-english); margin-bottom: 20px; }
+        .product-price span { font-size: 1rem; color: var(--text-main); font-family: var(--font-bengali); }
+        .product-badge { position: absolute; top: 15px; right: 15px; background: var(--secondary); color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+    </style>
+
+    <link rel="icon" type="image/jpeg" href="profile picture.jpeg">
+</head>
+<body>
+    <div class="top-bar"><div class="container top-bar-flex"><div class="top-bar-left"><span><i class="fa-solid fa-headset"></i> সাপোর্ট: +8801993418496, 01871583061</span><span class="ml-4"><i class="fa-brands fa-whatsapp whatsapp-icon"></i> 01993-418496</span></div><div class="top-bar-right"><span><i class="fa-solid fa-location-dot"></i> খাগড়াছড়ি সদর</span><div class="social-links ml-4"><a href="https://www.facebook.com/profile.php?id=61564795840906" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></div></div></div></div>
+    <header class="header" id="header"><div class="container header-flex"><a href="index.html" class="logo"><img src="profile picture.jpeg" alt="Digital Network" class="logo-img"><span class="logo-text">ডিজিটাল <span class="text-primary">নেটওয়ার্ক</span></span></a><nav class="desktop-nav"><ul><li><a href="index.html">হোম</a></li><li><a href="about.html">আমাদের পরিচিতি</a></li><li><a href="packages.html">প্যাকেজ</a></li><li><a href="coverage.html">কভারেজ</a></li><li><a href="speed-test.html">স্পিড টেস্ট</a></li><li><a href="shop.html" class="active">শপ</a></li></ul></nav><div class="header-actions"><a href="#quick-pay" class="btn btn-outline-primary"><i class="fa-solid fa-bolt"></i> কুইক পে</a><a href="#selfcare" class="btn btn-primary"><i class="fa-regular fa-user"></i> সেলফকেয়ার</a></div><button class="mobile-menu-toggle"><i class="fa-solid fa-bars"></i></button></div></header>
+
+    <div class="mobile-menu-overlay"></div>
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <img src="profile picture.jpeg" alt="Digital Network" class="mobile-logo">
+            <button class="mobile-menu-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html">হোম</a></li>
+            <li><a href="about.html">আমাদের পরিচিতি</a></li>
+            <li><a href="packages.html">প্যাকেজ</a></li>
+            <li><a href="coverage.html">কভারেজ</a></li>
+            <li><a href="speed-test.html">স্পিড টেস্ট</a></li>
+            <li><a href="shop.html" class="active">শপ</a></li>
+        </ul>
+    </div>
+
+    <!-- Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>ডিজিটাল নেটওয়ার্ক শপ</h1>
+            <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto; color: #cbd5e1;">রাউটার, অনু (ONU) এবং অন্যান্য প্রয়োজনীয় নেটওয়ার্কিং ডিভাইস সংগ্রহ করুন সরাসরি আমাদের কাছ থেকে।</p>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <section class="section-padding bg-gray">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle text-primary">আমাদের প্রোডাক্টস</span>
+                <h2>ব্র্যান্ডেড রাউটার ও <span class="text-primary">নেটওয়ার্ক এক্সেসরিজ</span></h2>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal-up">
+                    <div style="position: relative;">
+                        <span class="product-badge">Top Seller</span>
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=600&auto=format&fit=crop" style="filter: grayscale(1);" alt="Router" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">TP-Link Archer C6 Gigabit Router</h3>
+                        <p class="product-desc">ডুয়াল ব্যান্ড AC1200 গিগাবিট ওয়াই-ফাই রাউটার। স্মুথ 4K স্ট্রিমিং এবং গেমিং এর জন্য পারফেক্ট।</p>
+                        <div class="product-price">৳ 3,200</div>
+                        <a href="tel:01871583061" class="btn btn-outline-primary btn-block"><i class="fa-solid fa-cart-shopping mr-2"></i> অর্ডার করুন</a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal-up" style="transition-delay: 100ms;">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=600&auto=format&fit=crop" style="filter: sepia(1);" alt="Router" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Netis W1 300Mbps Router</h3>
+                        <p class="product-desc">বাজেটের মধ্যে সেরা রাউটার। ছোট বাসা বা অফিসের জন্য দারুণ স্পিড এবং কভারেজ।</p>
+                        <div class="product-price">৳ 1,200</div>
+                        <a href="tel:01871583061" class="btn btn-outline-primary btn-block"><i class="fa-solid fa-cart-shopping mr-2"></i> অর্ডার করুন</a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal-up" style="transition-delay: 200ms;">
+                    <div style="position: relative;">
+                        <span class="product-badge" style="background: #10b981;">New</span>
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=600&auto=format&fit=crop" alt="ONU" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">V-SOL EPON/GPON ONU</h3>
+                        <p class="product-desc">উচ্চ গতির ফাইবার অপটিক কানেকশনের জন্য নির্ভরযোগ্য ONU ডিভাইস। ১ বছরের ওয়ারেন্টি।</p>
+                        <div class="product-price">৳ 900</div>
+                        <a href="tel:01871583061" class="btn btn-outline-primary btn-block"><i class="fa-solid fa-cart-shopping mr-2"></i> অর্ডার করুন</a>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal-up" style="transition-delay: 300ms;">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=600&auto=format&fit=crop" style="filter: hue-rotate(90deg);" alt="Cable" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Cat6 Ethernet Patch Cable</h3>
+                        <p class="product-desc">পিসি বা গেমিং কনসোলে ল্যাগ ফ্রি ইন্টারনেট পেতে অরিজিনাল ক্যাট-৬ প্যাচ ক্যাবল। ৫ মিটার।</p>
+                        <div class="product-price">৳ 250</div>
+                        <a href="tel:01871583061" class="btn btn-outline-primary btn-block"><i class="fa-solid fa-cart-shopping mr-2"></i> অর্ডার করুন</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 text-light reveal-up">
+                <p><i class="fa-solid fa-truck-fast mr-2 text-primary"></i> হোম ডেলিভারি সুবিধা পেতে কল করুন অথবা আমাদের অফিসে ভিজিট করুন।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-col footer-about"><a href="index.html" class="logo footer-logo mb-3"><img src="profile picture.jpeg" alt="Digital Network" class="logo-img"><span class="logo-text text-white">ডিজিটাল <span class="text-primary">নেটওয়ার্ক</span></span></a><p class="footer-desc">খাগড়াছড়ির অন্যতম সেরা ফাইবার ব্রডব্যান্ড ইন্টারনেট সেবা প্রদানকারী প্রতিষ্ঠান। উচ্চ-গতির এবং নির্ভরযোগ্য ইন্টারনেট নিশ্চিত করা আমাদের লক্ষ্য।</p></div><div class="footer-col"><h3 class="footer-title">গুরুত্বপূর্ণ লিংক</h3><ul class="footer-links"><li><a href="index.html"><i class="fa-solid fa-angle-right mr-2"></i> হোম পেইজ</a></li><li><a href="about.html"><i class="fa-solid fa-angle-right mr-2"></i> আমাদের পরিচিতি</a></li><li><a href="packages.html"><i class="fa-solid fa-angle-right mr-2"></i> প্যাকেজ সমূহ</a></li></ul></div><div class="footer-col"><h3 class="footer-title">সাপোর্ট সেন্টার</h3><ul class="footer-contact"><li><i class="fa-solid fa-headset contact-icon"></i><div><span class="d-block">সাপোর্ট হটলাইন:</span><strong>+8801993418496</strong><br><strong>01871583061</strong></div></li></ul></div><div class="footer-col"><h3 class="footer-title">প্রধান অফিস</h3><ul class="footer-contact"><li><i class="fa-solid fa-location-dot contact-icon"></i><div><span class="d-block">ঠিকানা:</span>বণিক লাইন, মসজিদ রোড, খাগড়াছড়ি সদর, খাগড়াছড়ি।</div></li></ul></div></div><div class="footer-bottom"><div class="copyright">&copy; <span id="currentYear">2026</span> <strong>ডিজিটাল নেটওয়ার্ক</strong>। সর্বস্বত্ব সংরক্ষিত।</div><div class="credits">Developed and Design by: <a href="https://www.facebook.com/EvoRiseSolutions/" target="_blank" class="text-primary font-weight-bold">EvoRise Solution</a></div></div></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

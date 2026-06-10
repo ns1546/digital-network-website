@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের কভারেজ এরিয়া | Digital Network</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header { background: linear-gradient(135deg, var(--bg-dark), var(--primary-dark)); padding: 100px 0 60px; color: white; text-align: center; }
+        .page-header h1 { color: white; font-size: 3rem; margin-bottom: 20px; }
+        .coverage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 40px; }
+        .coverage-item { background: white; padding: 25px; border-radius: 10px; box-shadow: var(--shadow-sm); display: flex; align-items: center; gap: 15px; border: 1px solid var(--border-color); transition: var(--transition); }
+        .coverage-item:hover { border-color: var(--primary); transform: translateY(-5px); box-shadow: var(--shadow-md); }
+        .coverage-item i { color: var(--primary); font-size: 1.5rem; }
+        .coverage-item h3 { margin: 0; font-size: 1.2rem; }
+        .map-container { width: 100%; height: 400px; background-color: #e2e8f0; border-radius: 16px; margin-top: 50px; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
+        .map-placeholder { text-align: center; color: var(--text-light); }
+        .map-placeholder i { font-size: 4rem; color: #cbd5e1; margin-bottom: 15px; }
+    </style>
+
+    <link rel="icon" type="image/jpeg" href="profile picture.jpeg">
+</head>
+<body>
+    <div class="top-bar"><div class="container top-bar-flex"><div class="top-bar-left"><span><i class="fa-solid fa-headset"></i> সাপোর্ট: +8801993418496, 01871583061</span><span class="ml-4"><i class="fa-brands fa-whatsapp whatsapp-icon"></i> 01993-418496</span></div><div class="top-bar-right"><span><i class="fa-solid fa-location-dot"></i> খাগড়াছড়ি সদর</span><div class="social-links ml-4"><a href="https://www.facebook.com/profile.php?id=61564795840906" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></div></div></div></div>
+    <header class="header" id="header"><div class="container header-flex"><a href="index.html" class="logo"><img src="profile picture.jpeg" alt="Digital Network" class="logo-img"><span class="logo-text">ডিজিটাল <span class="text-primary">নেটওয়ার্ক</span></span></a><nav class="desktop-nav"><ul><li><a href="index.html">হোম</a></li><li><a href="about.html">আমাদের পরিচিতি</a></li><li><a href="packages.html">প্যাকেজ</a></li><li><a href="coverage.html" class="active">কভারেজ</a></li><li><a href="speed-test.html">স্পিড টেস্ট</a></li><li><a href="shop.html">শপ</a></li></ul></nav><div class="header-actions"><a href="#quick-pay" class="btn btn-outline-primary"><i class="fa-solid fa-bolt"></i> কুইক পে</a><a href="#selfcare" class="btn btn-primary"><i class="fa-regular fa-user"></i> সেলফকেয়ার</a></div><button class="mobile-menu-toggle"><i class="fa-solid fa-bars"></i></button></div></header>
+
+    <div class="mobile-menu-overlay"></div>
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <img src="profile picture.jpeg" alt="Digital Network" class="mobile-logo">
+            <button class="mobile-menu-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html">হোম</a></li>
+            <li><a href="about.html">আমাদের পরিচিতি</a></li>
+            <li><a href="packages.html">প্যাকেজ</a></li>
+            <li><a href="coverage.html" class="active">কভারেজ</a></li>
+            <li><a href="speed-test.html">স্পিড টেস্ট</a></li>
+            <li><a href="shop.html">শপ</a></li>
+        </ul>
+    </div>
+
+    <!-- Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>আমাদের কভারেজ এরিয়া</h1>
+            <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto; color: #cbd5e1;">খাগড়াছড়ি জেলার বিভিন্ন প্রান্তে আমাদের শক্তিশালী ফাইবার অপটিক নেটওয়ার্ক বিস্তৃত। আপনার এলাকায় সংযোগ সম্ভব কিনা তা নিচে দেখে নিন।</p>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <section class="section-padding bg-gray">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle text-primary">নেটওয়ার্ক কভারেজ</span>
+                <h2>যেসব এলাকায় আমাদের <span class="text-primary">সেবা বিদ্যমান</span></h2>
+            </div>
+            
+            <div class="coverage-grid">
+                <div class="coverage-item reveal-up"><i class="fa-solid fa-map-location-dot"></i><h3>খাগড়াছড়ি সদর</h3></div>
+                <div class="coverage-item reveal-up" style="transition-delay: 100ms;"><i class="fa-solid fa-map-location-dot"></i><h3>মহালছড়ি</h3></div>
+                <div class="coverage-item reveal-up" style="transition-delay: 200ms;"><i class="fa-solid fa-map-location-dot"></i><h3>দীঘিনালা</h3></div>
+                <div class="coverage-item reveal-up" style="transition-delay: 300ms;"><i class="fa-solid fa-map-location-dot"></i><h3>মাটিরাঙ্গা</h3></div>
+                <div class="coverage-item reveal-up"><i class="fa-solid fa-map-location-dot"></i><h3>পানছড়ি</h3></div>
+                <div class="coverage-item reveal-up" style="transition-delay: 100ms;"><i class="fa-solid fa-map-location-dot"></i><h3>বণিক লাইন এলাকা</h3></div>
+                <div class="coverage-item reveal-up" style="transition-delay: 200ms;"><i class="fa-solid fa-map-location-dot"></i><h3>মসজিদ রোড</h3></div>
+                <div class="coverage-item reveal-up" style="transition-delay: 300ms;"><i class="fa-solid fa-map-location-dot"></i><h3>এবং এর আশেপাশের এলাকা</h3></div>
+            </div>
+
+            <!-- Map Placeholder -->
+            <div class="map-container reveal-up">
+                <div class="map-placeholder">
+                    <i class="fa-solid fa-map-marked-alt"></i>
+                    <h3>Google Map</h3>
+                    <p>আপনার কোম্পানির অফিসিয়াল গুগল ম্যাপ লোকেশন এখানে যুক্ত করা যাবে।</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 reveal-up">
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">আপনার এলাকা লিস্টে না থাকলে আমাদের সাথে সরাসরি যোগাযোগ করুন। আমরা খুব দ্রুত আমাদের কভারেজ সম্প্রসারণ করছি।</p>
+                <a href="tel:01871583061" class="btn btn-primary btn-lg ripple-effect"><i class="fa-solid fa-phone mr-2"></i> কভারেজ চেক করতে কল করুন</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-col footer-about"><a href="index.html" class="logo footer-logo mb-3"><img src="profile picture.jpeg" alt="Digital Network" class="logo-img"><span class="logo-text text-white">ডিজিটাল <span class="text-primary">নেটওয়ার্ক</span></span></a><p class="footer-desc">খাগড়াছড়ির অন্যতম সেরা ফাইবার ব্রডব্যান্ড ইন্টারনেট সেবা প্রদানকারী প্রতিষ্ঠান। উচ্চ-গতির এবং নির্ভরযোগ্য ইন্টারনেট নিশ্চিত করা আমাদের লক্ষ্য।</p></div><div class="footer-col"><h3 class="footer-title">গুরুত্বপূর্ণ লিংক</h3><ul class="footer-links"><li><a href="index.html"><i class="fa-solid fa-angle-right mr-2"></i> হোম পেইজ</a></li><li><a href="about.html"><i class="fa-solid fa-angle-right mr-2"></i> আমাদের পরিচিতি</a></li><li><a href="packages.html"><i class="fa-solid fa-angle-right mr-2"></i> প্যাকেজ সমূহ</a></li></ul></div><div class="footer-col"><h3 class="footer-title">সাপোর্ট সেন্টার</h3><ul class="footer-contact"><li><i class="fa-solid fa-headset contact-icon"></i><div><span class="d-block">সাপোর্ট হটলাইন:</span><strong>+8801993418496</strong><br><strong>01871583061</strong></div></li></ul></div><div class="footer-col"><h3 class="footer-title">প্রধান অফিস</h3><ul class="footer-contact"><li><i class="fa-solid fa-location-dot contact-icon"></i><div><span class="d-block">ঠিকানা:</span>বণিক লাইন, মসজিদ রোড, খাগড়াছড়ি সদর, খাগড়াছড়ি।</div></li></ul></div></div><div class="footer-bottom"><div class="copyright">&copy; <span id="currentYear">2026</span> <strong>ডিজিটাল নেটওয়ার্ক</strong>। সর্বস্বত্ব সংরক্ষিত।</div><div class="credits">Developed and Design by: <a href="https://www.facebook.com/EvoRiseSolutions/" target="_blank" class="text-primary font-weight-bold">EvoRise Solution</a></div></div></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>
